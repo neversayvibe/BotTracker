@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: BotTracker
+## Notes: Track, document and report gathering bots (herbalism/mining) on Warmane Icecrown.
+## Author: Philip
+## Version: 1.1.0
+## SavedVariables: BotTrackerDB
+
+Core.lua
+Dialogs.lua
+UI.lua
+Details.lua
+Extras.lua
